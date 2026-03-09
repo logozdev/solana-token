@@ -4,6 +4,7 @@ SPL token for the Logoz ecosystem. This repo reserves the **LOGOZ** ticker on So
 
 - **Network:** Solana (mainnet when ready; use devnet for testing).
 - **Spec:** [TOKENOMICS.md](./TOKENOMICS.md) — supply, decimals, allocation, treasury, burn, vesting.
+- **Security & deployment:** [SECURITY_AND_DEPLOYMENT.md](./SECURITY_AND_DEPLOYMENT.md) — exemplary deployment, DEX/marketplace checklist, upgradeability.
 - **Code review:** [CODE_REVIEW.md](./CODE_REVIEW.md) — checklist before mainnet and for PRs.
 
 ---
@@ -41,6 +42,19 @@ npm run deploy:devnet
 ```
 
 Creates the mint, mints full supply to the payer’s ATA, revokes mint authority, and writes `addresses.devnet.json`. Set Metaplex metadata separately so the ticker shows as LOGOZ.
+
+---
+
+## Production-style deploy (mint + Metaplex metadata + revoke)
+
+For an exemplary deployment with metadata in one run (devnet or mainnet):
+
+```bash
+export SOLANA_KEYPAIR=~/.config/solana/id.json
+CLUSTER=devnet npm run deploy:production   # or CLUSTER=mainnet-beta
+```
+
+Creates legacy SPL mint, **Metaplex token metadata** (name, symbol, URI), mints full supply, then revokes mint authority. Writes `addresses.devnet.json` or `addresses.mainnet.json`. See [SECURITY_AND_DEPLOYMENT.md](./SECURITY_AND_DEPLOYMENT.md) for authority handover (e.g. metadata update authority → Squads) and DEX checklist.
 
 ---
 

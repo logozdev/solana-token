@@ -5,6 +5,7 @@ import {
   TOTAL_SUPPLY_RAW,
   SYMBOL,
   NAME,
+  METADATA_URI,
   ALLOCATION,
   BURN_FRACTION,
   DISCOUNT_FRACTION,
@@ -29,6 +30,10 @@ describe("constants", () => {
 
   it("NAME is Logoz", () => {
     expect(NAME).toBe("Logoz");
+  });
+
+  it("METADATA_URI points to logoz.dev token JSON", () => {
+    expect(METADATA_URI).toBe("https://logoz.dev/meta/token.json");
   });
 
   it("ALLOCATION percentages sum to 1", () => {

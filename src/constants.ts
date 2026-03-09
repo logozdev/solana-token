@@ -10,6 +10,9 @@ export const TOTAL_SUPPLY_RAW = TOTAL_SUPPLY_WHOLE * Math.pow(10, DECIMALS);
 export const SYMBOL = "LOGOZ";
 export const NAME = "Logoz";
 
+/** URI for Metaplex token metadata JSON (name, symbol, description, image). */
+export const METADATA_URI = "https://logoz.dev/meta/token.json";
+
 /** Allocation as fraction of total supply (0-1). */
 export const ALLOCATION = {
   earlyBackers: 0.2,
