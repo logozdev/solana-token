@@ -1,0 +1,13 @@
+#!/bin/sh
+# Pre-commit: run token tests and enforce 80% coverage.
+# Install with: npm run install-hook (from src/logoz-token).
+# When run by git, CWD is repo root (logoz).
+
+ROOT="$(git rev-parse --show-toplevel 2>/dev/null)"
+if [ -z "$ROOT" ]; then
+  echo "pre-commit: not in a git repo"
+  exit 1
+fi
+cd "$ROOT/src/logoz-token" || exit 1
+npm run test
+exit $?

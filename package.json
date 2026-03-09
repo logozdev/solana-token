@@ -1,0 +1,33 @@
+{
+  "name": "@logoz/token",
+  "version": "1.0.0",
+  "description": "LOGOZ SPL token — constants, allocation, burn, and devnet deploy",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run --coverage",
+    "test:watch": "vitest",
+    "deploy:devnet": "tsx scripts/deploy-devnet.ts",
+    "lint": "eslint src scripts --ext .ts",
+    "install-hook": "sh scripts/install-pre-commit.sh"
+  },
+  "keywords": ["solana", "spl-token", "logoz"],
+  "author": "Logoz",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.2.0",
+    "@vitest/coverage-v8": "^1.2.0",
+    "tsx": "^4.7.0",
+    "eslint": "^8.56.0",
+    "@typescript-eslint/eslint-plugin": "^6.18.0",
+    "@typescript-eslint/parser": "^6.18.0"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.87.0",
+    "@solana/spl-token": "^0.3.9"
+  }
+}

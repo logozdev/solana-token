@@ -1,0 +1,13 @@
+{
+  "mint": "<MINT_ADDRESS_AFTER_DEPLOY>",
+  "allocation": {
+    "earlyBackers": "<WALLET_OR_MULTISIG>",
+    "treasury": "<SQUADS_MULTISIG_ADDRESS>",
+    "demiurge": "<FOUNDER_WALLET_OR_VESTING>",
+    "futureGrowth": "<SQUADS_OR_A2A_MULTISIG>"
+  },
+  "burn": {
+    "addressOrNote": "<BURN_WALLET_ADDRESS_OR_TOKEN_2022_FLOW>"
+  },
+  "network": "mainnet-beta"
+}
